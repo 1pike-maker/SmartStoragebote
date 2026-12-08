@@ -14,7 +14,7 @@ public final class WarehouseBotClient implements ClientModInitializer {
     private static KeyBinding stopKey;
     private static SortingAssistant assistant;
 
-    @Override
+    @id86240433 (@Override)
     public void onInitializeClient() {
         BotConfig.load();
         assistant = new SortingAssistant();
@@ -25,6 +25,7 @@ public final class WarehouseBotClient implements ClientModInitializer {
                 GLFW.GLFW_KEY_P,
                 KeyBinding.Category.MISC
         ));
+
         stopKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.warehousebot.stop",
                 InputUtil.Type.KEYSYM,
@@ -36,9 +37,11 @@ public final class WarehouseBotClient implements ClientModInitializer {
             while (toggleKey.wasPressed()) {
                 assistant.toggle(client);
             }
+
             while (stopKey.wasPressed()) {
                 assistant.stop("Stopped by user");
             }
+
             assistant.tick(client);
         });
     }
