@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "warehousebot",
+  "version": "${version}",
+  "name": "WarehouseBot",
+  "description": "A configurable storage-organizing assistant for permitted Minecraft worlds and servers.",
+  "authors": ["WarehouseBot contributors"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.warehousebot.WarehouseBotClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
